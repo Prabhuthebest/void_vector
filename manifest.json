@@ -1,0 +1,17 @@
+{
+  "name": "Void Vector",
+  "short_name": "VoidVector",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#08090f",
+  "theme_color": "#08090f",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%2308090f'/><path d='M72,50 L32,24 L44,50 L32,76 Z' fill='%2300ffcc' stroke='%23ffffff' stroke-width='4'/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
